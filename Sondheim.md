@@ -57,3 +57,6 @@ https://www.broadwayworld.com/board/readmessage.php?thread=1034804\
 https://www.villagevoice.com/2011/07/21/the-five-best-sondheim-rhymes/\
 https://www.broadwayworld.com/board/readmessage.php?thread=1098611\
 https://www.broadwayworld.com/board/readmessage.php?thread=896093
+
+**Other broadway songs**
+From Sherman Edwards: ETIQUETTE-CONNECTICUT-PREDICATE(1) https://en.wikipedia.org/wiki/Sherman_Edwards
