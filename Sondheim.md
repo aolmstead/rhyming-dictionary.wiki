@@ -3,7 +3,7 @@ https://www.washingtonpost.com/lifestyle/style/style-conversational-week-1062-so
 "we've no time to sit and dither / while her withers wither with her" from Into the Woods
 
 From "Ah, but Underneath," I've always admired the dexterity of:
-	In the depths of her interior
+In the depths of her interior
 	Were fears she was inferior.
 	And something even eerier.
 	But no one dared to query her superior exterior.
