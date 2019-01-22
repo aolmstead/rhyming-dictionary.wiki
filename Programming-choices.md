@@ -5,6 +5,8 @@ https://kotlinfrompython.wordpress.com/2017/06/23/oop-vs-functional-no-contest/ 
 https://stackoverflow.com/questions/2984460/do-you-use-python-mostly-for-its-functional-or-object-oriented-features
 
 node.js? functionally?\
-https://codeburst.io/javascript-vs-ruby-vs-python-which-is-the-best-language-for-your-startup-e072b14bebc7
+https://codeburst.io/javascript-vs-ruby-vs-python-which-is-the-best-language-for-your-startup-e072b14bebc7\
+https://www.youtube.com/watch?v=U8XF6AFGqlc\
+https://www.youtube.com/watch?v=TlB_eWDSMt4
 
 https://www.reddit.com/r/flask/comments/2321oc/easiest_and_fastest_way_to_host_flask_python/
