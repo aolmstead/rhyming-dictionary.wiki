@@ -1,3 +1,7 @@
+orange / losenge
+silver / builder
+purple / hurtful
+
 Add the ability for rhymes to be found in the middle of words or phrases. e.g. a perfect rhyme spread between two or more words
 
 Technically, to search for perfect rhymes I would need to filter using word onsets.
