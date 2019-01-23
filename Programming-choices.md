@@ -1,3 +1,6 @@
+vs code, sublime text, atom\
+https://www.reddit.com/r/webdev/comments/8tej7e/what_is_the_best_editor_right_now_im_using_atom/
+
 functional vs object oriented python\
 https://blog.newrelic.com/engineering/python-programming-styles/ \
 https://medium.com/@sho.miyata.1/the-object-oriented-programming-vs-functional-programming-debate-in-a-beginner-friendly-nutshell-24fb6f8625cc \
