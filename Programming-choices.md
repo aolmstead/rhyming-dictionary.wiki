@@ -1,3 +1,5 @@
+github desktop - a simpler interface w/o the cmd line?
+
 vs code, sublime text, atom\
 https://www.reddit.com/r/webdev/comments/8tej7e/what_is_the_best_editor_right_now_im_using_atom/
 
