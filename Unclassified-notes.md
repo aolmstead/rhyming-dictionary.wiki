@@ -1,4 +1,11 @@
-putnam's word book - interesting - http://www.gutenberg.org/ebooks/13188
+http://www.onelook.com/reverse-dictionary.shtml \
+https://reversedictionary.org/ \
+https://www.powerthesaurus.org/ \
+https://www.visualthesaurus.com/ \
+http://www.roget.org/ \
+https://thesaurus.yourdictionary.com/
+
+putnam's word book http://www.gutenberg.org/ebooks/13188
 
 the moby project \
 https://www.npmjs.com/package/cmu-pronouncing-dictionary \
